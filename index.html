@@ -68,7 +68,7 @@ const G=[["Roblox","Robux",[80,400,800],"#5b21b6"],["eFootball","Coins",[130,550
 let cart=[],cur=0;
 const $=id=>document.getElementById(id);
 function show(){
-$("list").innerHTML=G.map((g,i)=>`<button class="game" style="background:${g[3]}" aria-pressed="${i==cur}" data-g="${i}"><i>${["🧱","⚽","🪖","😎😎😎😎😎😎محمد"][i]}</i>${g[0]}<small>${g[1]}</small></button>`).join("");
+$("list").innerHTML=G.map((g,i)=>`<button class="game" style="background:${g[3]}" aria-pressed="${i==cur}" data-g="${i}"><i>${["🧱","⚽","🪖","محمد"][i]}</i>${g[0]}<small>${g[1]}</small></button>`).join("");
 const g=G[cur];
 $("title").textContent="باقات "+g[0];
 $("packs").innerHTML=g[2].map(a=>`<div class="box pack"><span><bdi>${a} ${g[1]}</bdi><br><small>السعر: يُحدد لاحقاً</small></span><button data-a="${a} ${g[1]} — ${g[0]}">أضف للسلة</button></div>`).join("");
